@@ -5,7 +5,7 @@
   "url": "https://www.pokemoncenter.com/category/new-releases",
   "available": false,
   "price": null,
-  "checkedAt": "2026-12-19T14:45:12.972Z",
+  "checkedAt": "2026-12-19T18:55:08.912Z",
   "chars": 0,
   "blocked": true
  },
@@ -15,7 +15,7 @@
   "url": "https://www.pokemoncenter.com/category/trading-card-game",
   "available": false,
   "price": null,
-  "checkedAt": "2026-12-19T14:45:22.230Z",
+  "checkedAt": "2026-12-19T18:55:18.192Z",
   "chars": 0,
   "blocked": true
  },
@@ -25,7 +25,7 @@
   "url": "https://www.pokemoncenter.com/product/10-10447-111",
   "available": false,
   "price": null,
-  "checkedAt": "2026-12-19T14:45:31.500Z",
+  "checkedAt": "2026-12-19T18:55:27.351Z",
   "chars": 0,
   "blocked": true
  },
@@ -35,7 +35,7 @@
   "url": "https://www.pokemoncenter.com/product/10-10416-112",
   "available": false,
   "price": null,
-  "checkedAt": "2026-12-19T14:45:40.677Z",
+  "checkedAt": "2026-12-19T18:55:36.559Z",
   "chars": 0,
   "blocked": true
  },
@@ -45,8 +45,8 @@
   "url": "https://www.target.com/s?searchTerm=pokemon+elite+trainer+box",
   "available": false,
   "price": null,
-  "checkedAt": "2026-12-19T14:45:50.400Z",
-  "chars": 1073,
-  "blocked": true
+  "checkedAt": "2026-12-19T18:55:46.343Z",
+  "chars": 1535,
+  "blocked": false
  }
 ]
