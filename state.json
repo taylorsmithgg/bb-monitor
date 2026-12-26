@@ -5,7 +5,7 @@
   "url": "https://www.pokemoncenter.com/category/new-releases",
   "available": false,
   "price": null,
-  "checkedAt": "2026-12-26T11:29:53.284Z",
+  "checkedAt": "2026-12-26T16:57:54.978Z",
   "chars": 0,
   "blocked": true
  },
@@ -14,39 +14,39 @@
   "store": "Pokémon Center",
   "url": "https://www.pokemoncenter.com/category/trading-card-game",
   "available": false,
-  "price": "$271.63",
-  "checkedAt": "2026-12-26T11:30:02.491Z",
-  "chars": 4733,
-  "blocked": false
+  "price": null,
+  "checkedAt": "2026-12-26T16:58:04.240Z",
+  "chars": 0,
+  "blocked": true
  },
  {
   "name": "30th Celebration Pokemon Center ETB",
   "store": "Pokémon Center",
   "url": "https://www.pokemoncenter.com/product/10-10447-111",
   "available": false,
-  "price": "$59.99",
-  "checkedAt": "2026-12-26T11:30:13.036Z",
-  "chars": 8043,
-  "blocked": false
+  "price": null,
+  "checkedAt": "2026-12-26T16:58:13.466Z",
+  "chars": 0,
+  "blocked": true
  },
  {
   "name": "Mega Evolution Pitch Black Pokemon Center ETB",
   "store": "Pokémon Center",
   "url": "https://www.pokemoncenter.com/product/10-10416-112",
   "available": false,
-  "price": "$59.99",
-  "checkedAt": "2026-12-26T11:30:23.604Z",
-  "chars": 7781,
-  "blocked": false
+  "price": null,
+  "checkedAt": "2026-12-26T16:58:22.693Z",
+  "chars": 0,
+  "blocked": true
  },
  {
   "name": "Target Pokemon trading cards",
   "store": "Target",
   "url": "https://www.target.com/s?searchTerm=pokemon+elite+trainer+box",
   "available": false,
-  "price": null,
-  "checkedAt": "2026-12-26T11:30:33.520Z",
-  "chars": 1079,
-  "blocked": true
+  "price": "$59.99",
+  "checkedAt": "2026-12-26T16:58:32.391Z",
+  "chars": 5317,
+  "blocked": false
  }
 ]
